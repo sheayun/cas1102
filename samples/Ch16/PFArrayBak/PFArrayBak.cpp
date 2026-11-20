@@ -1,3 +1,4 @@
+#include "PFArray.h"
 #include "PFArrayBak.h"
 
 namespace PFArrayCAS1102 {
