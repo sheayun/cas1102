@@ -23,6 +23,16 @@ int main() {
             cout << *i;
         }
         cout << endl;
+        cout << "A little tweak:\n";
+        for (i = q.begin(); i != q.end(); i++) {
+            if (*i == 'a') {
+                *i = 'A';
+            }
+        }
+        for (i = q.begin(); i != q.end(); i++) {
+            cout << *i;
+        }
+        cout << endl;
         cout << "Again? (y/n): ";
         cin >> ans;
         cin.ignore(10000, '\n');

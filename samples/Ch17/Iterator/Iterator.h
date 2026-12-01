@@ -8,6 +8,7 @@ class Node {
 public:
     Node(T theData, Node<T> *theLink) : data(theData), link(theLink) {}
     const T &getData() const { return data; }
+    T &getData() { return data; }
     Node<T> *getLink() const { return link; }
     void setData(const T &theData) { data = theData; }
     void setLink(Node<T> *theLink) { link = theLink; }
@@ -21,7 +22,7 @@ class ListIterator {
 public:
     ListIterator() : current(nullptr) {}
     ListIterator(Node<T> *initial) : current(initial) {}
-    const T &operator *() const { return current->getData(); }
+    T &operator *() const { return current->getData(); }
     ListIterator &operator ++() // prefix increment
     {
         current = current->getLink();
